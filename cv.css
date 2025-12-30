@@ -1,0 +1,50 @@
+
+@font-face{
+            font-family: 'Sensation';
+            src: url('resources/sansation/Sansation_Regular.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+/* lightZone */
+.lightZone{
+            background-color: var(--light);
+            color: var(--dark);
+        }
+
+/* darkZone */
+.darkZone{
+            background-color: var(--dark);
+            color: var(--light);
+        }
+
+/* lightZone h1 */
+.lightZone h1{
+            border-bottom: 2px solid var(--dark);
+            font-size: 38px;
+            padding-bottom: 6px;
+        }
+
+/* darkZone h1 */
+.darkZone h1{
+            border-bottom: 2px solid var(--light);
+            font-size: 38px;
+            padding-bottom: 6px;
+        }
+
+/* darkZone section section h1 */
+.lightZone section section h1{
+            border: none;
+            font-size: 20px;
+        }       
+/* 7) header span : font Sensation et taille 38px */
+        header span{
+            font-family: 'Sensation', sans-serif;
+            font-size: 38px;
+            display: inline-block;
+            vertical-align: middle;
+        }
+/* 8) ajouter une bordure à la classe .container de bootstrap */
+        .container{
+            border: 2px solid var(--dark);
+        }
