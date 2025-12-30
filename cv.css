@@ -48,3 +48,8 @@
         .container{
             border: 2px solid var(--dark);
         }
+
+header > section {
+  margin-top: 5.5rem;
+  padding-top: 0.25rem;
+}      
